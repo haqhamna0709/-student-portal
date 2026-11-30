@@ -2,31 +2,16 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #f0f4f8;
-    margin: 0;
-    padding: 0;
-}
-
-.container {
-    width: 70%;
-    margin: 60px auto;
-    background-color: white;
-    padding: 30px;
     text-align: center;
-    border-radius: 10px;
-    box-shadow: 0 0 10px gray;
+    padding: 40px;
 }
 
 h1 {
     color: #1e3a8a;
 }
 
-h2 {
-    color: #333333;
-}
-
 p {
-    font-size: 17px;
-    color: #444444;
+    font-size: 18px;
 }
 
 button {
@@ -36,22 +21,4 @@ button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
-}
-
-button:hover {
-    background-color: #2563eb;
-}
-
-.welcome-banner {
-    background-color: #1e3a8a;
-    color: white;
-    text-align: center;
-    padding: 30px;
-    border-radius: 10px;
-    margin-bottom: 20px;
-}
-
-.welcome-banner h1 {
-    font-size: 28px;
-    margin-bottom: 10px;
 }

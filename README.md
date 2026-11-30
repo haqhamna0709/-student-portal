@@ -17,8 +17,8 @@ HTML, CSS and JavaScript.
 
 ## How to Run
 1. Download or clone the repository.
-2. Open the project folder in VS Code.
+2. Open the folder in VS Code.
 3. Open index.html in a browser.
 
 ## Author
-Hamna Rizwan
+Ali Usman
